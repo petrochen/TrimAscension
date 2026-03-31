@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "DSD",
+        "DMD",
+        "DSD"
+    ],
+    "key": {
+        "D": {"item": "minecraft:diamond"},
+        "S": {"item": "minecraft:cobblestone"},
+        "M": {"item": "minecraft:map"}
+    },
+    "result": {
+        "id": "trim_ascension:coast_trim_map",
+        "count": 1
+    }
+}

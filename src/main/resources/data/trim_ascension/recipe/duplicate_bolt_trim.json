@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "DDD",
+        "DTD",
+        "DSD"
+    ],
+    "key": {
+        "D": {"item": "minecraft:diamond"},
+        "T": {"item": "minecraft:bolt_armor_trim_smithing_template"},
+        "S": {"item": "minecraft:copper_block"}
+    },
+    "result": {
+        "id": "minecraft:bolt_armor_trim_smithing_template",
+        "count": 2
+    }
+}

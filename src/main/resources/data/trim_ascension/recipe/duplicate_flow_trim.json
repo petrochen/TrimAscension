@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "DDD",
+        "DTD",
+        "DSD"
+    ],
+    "key": {
+        "D": {"item": "minecraft:diamond"},
+        "T": {"item": "minecraft:flow_armor_trim_smithing_template"},
+        "S": {"item": "minecraft:chiseled_tuff"}
+    },
+    "result": {
+        "id": "minecraft:flow_armor_trim_smithing_template",
+        "count": 2
+    }
+}

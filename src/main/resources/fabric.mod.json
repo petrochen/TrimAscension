@@ -1,0 +1,23 @@
+{
+    "schemaVersion": 1,
+    "id": "trim_ascension",
+    "version": "${version}",
+    "name": "Trim Ascension",
+    "description": "Armor trims and colors grant unique passive and active abilities with boss progression",
+    "authors": ["TrimAscension"],
+    "contact": {},
+    "license": "All-Rights-Reserved",
+    "icon": "assets/trim_ascension/icon.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": ["com.trimascension.TrimAscension"],
+        "client": ["com.trimascension.TrimAscensionClient"]
+    },
+    "mixins": [],
+    "depends": {
+        "fabricloader": ">=0.18.0",
+        "minecraft": "~26.1",
+        "java": ">=25",
+        "fabric-api": "*"
+    }
+}

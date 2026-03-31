@@ -49,6 +49,7 @@ public class AbilityRegistry {
         FlowAbility.registerTickHandler();
         EyeAbility.registerTickHandler();
         BoltAbility.registerTickHandler();
+        SilenceAbility.registerTickHandler();
     }
 
     public static void register(TrimAbility ability) {

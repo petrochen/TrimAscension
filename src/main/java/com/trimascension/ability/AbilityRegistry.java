@@ -47,6 +47,8 @@ public class AbilityRegistry {
         register(new FlowAbility());
         // Register FlowAbility's tick handler for the temporal field
         FlowAbility.registerTickHandler();
+        EyeAbility.registerTickHandler();
+        BoltAbility.registerTickHandler();
     }
 
     public static void register(TrimAbility ability) {
